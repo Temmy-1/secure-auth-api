@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Secrets - NEVER commit these
+.env
+*.pem
+*.key
+
+# Logs and databases
+logs/*.jsonl
+*.sqlite
+*.db
+
+# System files
+.DS_Store
+coverage/
